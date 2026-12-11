@@ -10,7 +10,7 @@
 - **Uygulama Kimliği (`applicationId`):** `com.fluidgalaxy.codeflow`
 - **Geliştirici / Şirket:** Fluid Galaxy Labs
 - **Resmi İletişim ve Destek E-postası:** [fluidgalaxylabs@gmail.com](mailto:fluidgalaxylabs@gmail.com)
-- **Sürüm:** `1.0` (`versionCode: 1`)
+- **Sürüm:** `1.6.0` (`versionCode: 9`)
 - **Kamuya Açık Gizlilik Politikası URL'si:** `[YAYIN ÖNCESİ DOLDURULACAK – Herkese açık HTTPS URL]`
 
 ---
@@ -33,6 +33,9 @@ VERIQ, `OtpNotificationListenerService` üzerinden Android'in sistem **Bildirim 
 - **Panoya Yazma (`OtpClipboardHelper`):** Algılanan OTP kodu, **"Otomatik Kopyalama"** (`auto_copy`) ayarı açıksa veya kullanıcı Ana Sayfa'daki / VERIQ bildirimindeki **Kopyala** butonuna dokunursa `ClipboardManager.setPrimaryClip` aracılığıyla panoya yazılır.
 - **Otomatik Pano Temizleme ve Pano Verilerinin Korunması:** Kullanıcının seçtiği süre dolduğunda (`30 Saniye`, `1 Dakika`, `5 Dakika`; `Kapalı` seçeneğinde zamanlayıcı çalışmaz) VERIQ, kullanıcının bu sürede panoya kopyaladığı başka kişisel verileri yanlışlıkla silmemek için bellek içi eşitlik kontrolü amacıyla `ClipboardManager.primaryClip` değerini okuyup son kopyalanan OTP koduyla karşılaştırır. Panoda farklı bir içerik varsa panoya hiç dokunulmaz; panodan okunan diğer kullanıcı verileri asla incelenmez, saklanmaz, loglanmaz veya sunucuya gönderilmez. Yalnızca panoda hâlâ aynı OTP kodu duruyorsa pano boşaltılır (`""`).
 - **Android Sistem Davranışları:** Android 10+ sürümlerinde uygulama arka plandayken sistem pano okuma/yazma erişimini kısıtlayabilir; Android 12+ (API 31+) sürümlerinde ise sistem pano erişimi gerçekleştiğinde ekranda sistem bildirim uyarısı gösterebilir. VERIQ sistem kısıtlaması durumunda çökmeden hatayı güvenle yoksayar.
+- **Hassas İçerik İşareti ve Sahiplik Takibi (1.6.0):** Kopyalanan kod, Android 13+ klavye/pano önizlemesinde gizlenmesi için hassas içerik olarak işaretlenir. Android 10+ arka planda pano içeriğinin okunmasını engellediğinde VERIQ içerik okumaz; yalnızca kendi kopyasından sonra pano değişikliği algılanmadıysa panoyu temizler. Sistem bu değişiklik bildirimini arka planda geciktirebileceği için nadiren o sırada kopyalanmış başka bir içerik de temizlenebilir.
+- **Son Kod Süresi (1.6.0):** Ana Sayfa'da gösterilen son kod, pano temizleme süresi kadar (en fazla 10 dakika) saklanır; süre dolunca kalıcı depodan silinir. Pano otomatik kopyalama kapalıysa bildirim ve titreşim yine çalışır, kod yalnızca Kopyala'ya dokunulunca panoya yazılır.
+- **Android 15+ Hassas Bildirim Koruması:** Sistem bazı doğrulama kodu bildirimlerinin içeriğini diğer uygulamalardan gizler; VERIQ bu kodları okuyamaz. Bu durumda yalnızca cihazda bir sayaç ve son algılama zamanı tutulur (içerik veya kod tutulmaz) ve İzinler ekranında bilgi kartı gösterilir. Klasik bildirim teması, kilit ekranında hassas içeriği gizleme ayarınız açıksa kodu göstermez.
 
 ---
 
@@ -60,13 +63,13 @@ VERIQ `AndroidManifest.xml` dosyasında yalnızca uzaktan minimum sürüm doğru
   - `https://raw.githubusercontent.com/fluidgalaxylabs-dotcom/fluid-galaxy-veriq/main/docs/version.json`
 - Bu istek sonucunda sunucudan yalnızca `{ "minimumVersionCode": <pozitif tam sayı> }` bilgisini içeren JSON dosyası okunur ve uygulamanın yüklü `versionCode` değeriyle bellekte karşılaştırılır.
 - Bu istek sırasında **hiçbir kullanıcı verisi, bildirim içeriği, OTP kodu, cihaz tanımlayıcısı veya analitik bilgisi sunucuya gönderilmez**; alınan JSON verisi DataStore'a yazılmaz.
-- Sistem **fail-closed** çalışır: internet bağlantısı yoksa veya geçerli sürüm doğrulaması alınamazsa uygulama ana ekrana geçişi kilitler.
+- Sürüm kontrolü uygulamayı engellemez: internet yoksa veya doğrulama alınamazsa uygulama normal çalışır; yalnızca sunucu daha yeni bir minimum sürüm bildirirse güncelleme istemi gösterilir. Başarılı kontrol yaklaşık 20 dakika tekrarlanmaz.
 
 ---
 
 ## 6. Üçüncü Taraf Kütüphaneler ve SDK'lar
 
-`gradle/libs.versions.toml` ve `app/build.gradle.kts` incelemesine göre projede yalnızca Kotlin ve resmi Android Jetpack kütüphaneleri (`androidx.core:core-ktx`, `androidx.lifecycle:lifecycle-runtime-ktx`, `androidx.activity:activity-compose`, `androidx.compose.*`, `androidx.datastore:datastore-preferences`) yer almaktadır. **Üçüncü taraf reklam, analitik, telemetri veya hata izleme (crash reporting) SDK'sı bulunmamaktadır.**
+`gradle/libs.versions.toml` ve `app/build.gradle.kts` incelemesine göre projede yalnızca Kotlin ve resmi Android Jetpack kütüphaneleri (`androidx.core:core-ktx`, `androidx.lifecycle:lifecycle-runtime-ktx`, `androidx.activity:activity-compose`, `androidx.compose.*`, `androidx.datastore:datastore-preferences`, `androidx.palette:palette` (marka renkleri yalnızca cihazda uygulama simgesinden hesaplanır), `androidx.compose.material:material-icons-extended`) yer almaktadır. **Üçüncü taraf reklam, analitik, telemetri veya hata izleme (crash reporting) SDK'sı bulunmamaktadır.**
 
 ---
 
@@ -97,7 +100,7 @@ Uygulamanın veri işleme pratiklerinde değişiklik olduğunda bu belge güncel
 - **Application ID (`applicationId`):** `com.fluidgalaxy.codeflow`
 - **Developer / Company:** Fluid Galaxy Labs
 - **Official Contact and Support Email:** [fluidgalaxylabs@gmail.com](mailto:fluidgalaxylabs@gmail.com)
-- **Version:** `1.0` (`versionCode: 1`)
+- **Version:** `1.6.0` (`versionCode: 9`)
 - **Public Privacy Policy URL:** `[TO BE FILLED BEFORE PUBLISHING – Public HTTPS URL]`
 
 ---
@@ -120,6 +123,9 @@ VERIQ accesses notifications authorized by the user through Android's system **N
 - **Writing to Clipboard (`OtpClipboardHelper`):** Detected OTP codes are written to the clipboard via `ClipboardManager.setPrimaryClip` when **Auto Copy** (`auto_copy`) is enabled or when the user taps **Kopyala** on the Home screen or VERIQ notification.
 - **Auto Clipboard Clear and Protection:** When the configured timeout expires (`30s`, `1m`, `5m`; disabled when set to `Off`), VERIQ checks `ClipboardManager.primaryClip` strictly in memory for equality against the last copied OTP code (`currentClipboardText == code`) so user-copied content is not accidentally erased. If another value is present, VERIQ leaves the clipboard untouched; other clipboard contents are never inspected, stored, logged, or transmitted. If the same OTP code remains, the clipboard is cleared (`""`).
 - **Android System Behavior:** Depending on the Android OS version (Android 10+ background clipboard limits and Android 12+ clipboard access system toasts), system restrictions are handled gracefully without crashing.
+- **Sensitive Flag and Ownership Tracking (1.6.0):** The copied code is flagged as sensitive so Android 13+ keyboard/clipboard previews hide it. When Android 10+ blocks reading the clipboard in the background, VERIQ reads nothing and clears the clipboard only if no clipboard change was observed after its own copy. Because the system may delay that change signal in the background, content copied at that moment may rarely be cleared as well.
+- **Last Code Lifetime (1.6.0):** The last code shown on the Home screen is kept only for the clipboard-clear duration (at most 10 minutes) and is then removed from storage. With Auto Copy off, the notification and vibration still work; the code is written to the clipboard only when you tap Copy.
+- **Android 15+ Sensitive Notification Protection:** The system hides the content of some verification-code notifications from other apps, so VERIQ cannot read those codes. In that case only an on-device counter and last-seen time are kept (no content or code), and an info card is shown on the Permissions screen. In the classic notification theme the code is not shown on the lock screen when your lock-screen setting hides sensitive content.
 
 ---
 
@@ -138,18 +144,19 @@ VERIQ stores all persistent preferences and local records strictly on the user's
 
 ## 5. Remote Minimum Version Check via GitHub
 
-VERIQ declares `android.permission.INTERNET` and `android.permission.ACCESS_NETWORK_STATE` in `AndroidManifest.xml` solely for fail-closed remote minimum version verification (`AppVersionChecker.kt`):
+VERIQ declares `android.permission.INTERNET` and `android.permission.ACCESS_NETWORK_STATE` in `AndroidManifest.xml` solely for remote minimum version verification (`AppVersionChecker.kt`):
 
 - At startup and whenever returning to the foreground (`ON_RESUME`), VERIQ checks network availability via `ConnectivityManager` and performs an uncached **HTTPS GET** request to:
   - `https://raw.githubusercontent.com/fluidgalaxylabs-dotcom/fluid-galaxy-veriq/main/docs/version.json`
 - Only `{ "minimumVersionCode": <positive integer> }` is read and compared in memory against the installed app `versionCode`.
 - **No personal data, notification text, OTP code, analytics event, or device identifier is sent in this request**, and the response is not persisted to DataStore.
+- The version check never blocks the app: without internet or a valid response the app keeps working; an update prompt appears only if the server reports a newer minimum version. A successful check is not repeated for about 20 minutes.
 
 ---
 
 ## 6. Third-Party Libraries and SDKs
 
-Per `gradle/libs.versions.toml` and `app/build.gradle.kts`, VERIQ uses only Kotlin and official Android Jetpack / Material3 / Compose / DataStore libraries. **No third-party advertising, analytics, telemetry, or crash-reporting SDK is included.**
+Per `gradle/libs.versions.toml` and `app/build.gradle.kts`, VERIQ uses only Kotlin and official Android Jetpack / Material3 / Compose / DataStore / Palette (on-device brand colour from app icons) / Material Icons Extended libraries. **No third-party advertising, analytics, telemetry, or crash-reporting SDK is included.**
 
 ---
 
