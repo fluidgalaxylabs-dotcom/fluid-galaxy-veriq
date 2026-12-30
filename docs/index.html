@@ -1,351 +1,79 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VERIQ – Gizlilik Politikası | Privacy Policy</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #000000;
-      --surface: #121214;
-      --surface-variant: #1b1b1f;
-      --border: #2a2a30;
-      --text: #f3f4f6;
-      --muted: #b0b4be;
-      --accent: #cfd6e3;
-      --link: #9cc2ff;
-      --btn-active-bg: #2b2f38;
-      --btn-active-border: #6b768c;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 28px 16px 56px;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
-    }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-    header, .policy-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px 24px;
-      margin-bottom: 16px;
-    }
-    .top-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-    .brand-title {
-      margin: 0;
-      font-size: 1.7rem;
-      letter-spacing: -0.01em;
-    }
-    .lang-switcher {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--surface-variant);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 4px;
-    }
-    .lang-btn {
-      appearance: none;
-      background: transparent;
-      border: 1px solid transparent;
-      border-radius: 999px;
-      color: var(--muted);
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 6px 14px;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-    .lang-btn:hover {
-      color: var(--text);
-    }
-    .lang-btn[aria-pressed="true"] {
-      background: var(--btn-active-bg);
-      border-color: var(--btn-active-border);
-      color: var(--text);
-    }
-    .lang-sep {
-      color: var(--border);
-      user-select: none;
-    }
-    .meta-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 10px;
-      margin-top: 14px;
-    }
-    .meta-item {
-      background: var(--surface-variant);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 0.92rem;
-    }
-    .meta-label {
-      display: block;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-bottom: 2px;
-    }
-    h2 {
-      margin: 0 0 14px;
-      font-size: 1.3rem;
-      color: var(--accent);
-    }
-    h3 {
-      margin: 22px 0 8px;
-      font-size: 1.04rem;
-      color: var(--text);
-    }
-    p, li {
-      color: var(--muted);
-      font-size: 0.96rem;
-    }
-    ul {
-      margin: 6px 0 12px;
-      padding-left: 20px;
-    }
-    li + li {
-      margin-top: 6px;
-    }
-    strong {
-      color: var(--text);
-    }
-    a {
-      color: var(--link);
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    code {
-      background: var(--surface-variant);
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-size: 0.88em;
-      color: var(--text);
-      word-break: break-word;
-    }
-    .is-hidden {
-      display: none;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>VERIQ · Gizlilik Politikası | Privacy Policy</title>
+<meta name="description" content="VERIQ gizlilik politikası ve KVKK aydınlatma metni. VERIQ privacy policy.">
+<link rel="icon" href="veriq-icon.png">
+<style>
+:root{color-scheme:dark;--bg:#000;--card:#101010;--line:#262626;--text:#fff;--soft:#c6c8cc;--sec:#a6a6a6;--green:#70c58a;--yellow:#f2bd58;--blue:#8ab4ff;--pill:#202124;--pline:#343539;--sel:#414247}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 120px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.top img{width:44px;height:44px;border-radius:12px;border:1px solid var(--line)}
+.brand{font-weight:700;font-size:19px;line-height:1.2}.brand small{display:block;font-weight:400;font-size:13px;color:var(--sec)}
+.lang{margin-left:auto;display:flex;background:var(--pill);border:1px solid var(--pline);border-radius:99px;padding:3px}
+.lang a{color:var(--sec);text-decoration:none;font-size:14px;font-weight:500;padding:7px 14px;border-radius:99px}
+.lang a[aria-current]{background:var(--sel);color:#fff}
+h1{font-size:30px;line-height:1.2;margin:0 0 6px;outline:0;text-wrap:balance}.sub{color:var(--sec);margin:0 0 20px;padding:0 0 2px}
+.label{color:var(--sec);font-size:14px;font-weight:500;margin:26px 4px 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin:0 0 14px}
+h2{font-size:18px;line-height:1.3;margin:0 0 8px}.card p,.card li{color:var(--soft)}.card p{margin:0 0 10px}.card>:last-child{margin-bottom:0}
+strong{color:#fff;font-weight:500}.card>ul:not(.status){margin:0 0 10px;padding-left:20px}.card>ul:not(.status) li{margin:6px 0}
+a{color:var(--blue);overflow-wrap:anywhere}
+.cardhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}.cardhead h2{margin:0}
+.chip{font-size:13px;color:var(--green);border:1px solid #365a41;background:#16231a;border-radius:99px;padding:2px 12px}
+.status{list-style:none;margin:10px 0 0;padding:0}.status li{display:flex;align-items:baseline;gap:12px;padding:6px 0}
+.dot{flex:none;width:9px;height:9px;border-radius:50%}.dot.g{background:var(--green)}.dot.y{background:var(--yellow)}
+.k{color:#fff}.v{margin-left:auto;text-align:right}.v.g{color:var(--green)}.v.y{color:var(--yellow)}
+.rows{margin-bottom:10px}.row{padding:14px 0;border-top:1px solid var(--line)}.row:first-child{border:0;padding-top:4px}.row:last-child{padding-bottom:0}.row p{margin:4px 0 0}
+.rowhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}h3{font-size:16px;font-weight:500;margin:0}.tag{font-size:14px;color:var(--sec)}
+.facts{display:grid;grid-template-columns:112px 1fr;gap:10px 14px;margin:0 0 12px}.facts dt{color:var(--sec)}.facts dd{margin:0;color:var(--soft);min-width:0}
+.tabs{display:flex;gap:2px;background:var(--pill);border:1px solid var(--pline);border-radius:32px;padding:5px;margin:0 0 28px}
+.tabs a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px 7px;border-radius:27px;color:#a1a1a6;text-decoration:none;font-size:12px;line-height:1.25;font-weight:500;white-space:nowrap}
+.tabs svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs a:hover{color:#fff}.tabs a[aria-current]{background:var(--sel);color:#fff}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+footer{color:var(--sec);font-size:14px;margin:28px 4px 0}
+.js [data-lang],.js .pane{display:none}.js .tabs.on{display:flex}.js .pane.on,.js footer.on{display:block}
+.js .tabs{position:fixed;z-index:5;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(420px,calc(100% - 32px));margin:0;box-shadow:0 0 0 10px rgba(0,0,0,.35)}
+@media(min-width:760px){.js .tabs{position:sticky;top:14px;bottom:auto;left:auto;transform:none;width:100%;margin:0 0 28px}.tabs a{flex-direction:row;justify-content:center;gap:8px;font-size:14px;padding:11px 8px}.tabs svg{width:20px;height:20px}.wrap{padding-top:32px;padding-bottom:64px}}
+@media(max-width:400px){.facts{grid-template-columns:1fr;gap:0}.facts dd{margin-bottom:10px}.status li{flex-wrap:wrap}}
+@media print{.js .tabs,.lang{display:none!important}body{background:#fff}}
+</style>
 </head>
 <body>
-  <main class="container">
-    <header>
-      <div class="top-bar">
-        <h1 class="brand-title" id="header-title">VERIQ – Gizlilik Politikası</h1>
-        <nav class="lang-switcher" aria-label="Language switcher / Dil seçici">
-          <button type="button" class="lang-btn" id="btn-tr" aria-pressed="true" onclick="setLanguage('tr')">Türkçe</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setLanguage('en')">English</button>
-        </nav>
-      </div>
-      <p id="header-subtitle">VERIQ Android uygulamasının gerçek kaynak kodu davranışı incelenerek hazırlanmış resmi gizlilik politikası.</p>
-      <div class="meta-grid">
-        <div class="meta-item">
-          <span class="meta-label" id="meta-app-label">Uygulama ve Kimlik</span>
-          <strong>VERIQ</strong> (<code>com.fluidgalaxy.codeflow</code>)
-        </div>
-        <div class="meta-item">
-          <span class="meta-label" id="meta-dev-label">Geliştirici / Şirket</span>
-          <strong>Fluid Galaxy Labs</strong>
-        </div>
-        <div class="meta-item">
-          <span class="meta-label" id="meta-email-label">Resmi İletişim ve Destek</span>
-          <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a>
-        </div>
-      </div>
-    </header>
-
-    <!-- TURKCE BOLUM (VARSAYILAN) -->
-    <section id="content-tr" class="policy-card" lang="tr">
-      <h2>VERIQ – Gizlilik Politikası</h2>
-
-      <h3>1. Uygulama ve Geliştirici Bilgisi</h3>
-      <ul>
-        <li><strong>Uygulama Adı:</strong> VERIQ</li>
-        <li><strong>Uygulama Kimliği (<code>applicationId</code>):</strong> <code>com.fluidgalaxy.codeflow</code></li>
-        <li><strong>Geliştirici / Şirket:</strong> Fluid Galaxy Labs</li>
-        <li><strong>Resmi İletişim ve Destek E-postası:</strong> <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></li>
-        <li><strong>Sürüm:</strong> <code>1.6.0</code> (<code>versionCode: 9</code>)</li>
-      </ul>
-
-      <h3>2. Bildirim Erişimi ve OTP Algılama</h3>
-      <p>VERIQ, <code>OtpNotificationListenerService</code> üzerinden Android sistem <strong>Bildirim Erişimi (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>)</strong> yetkisiyle yalnızca kullanıcının yetkilendirdiği bildirimlere erişir. <strong>Bildirim erişimi izni verilmeden uygulamanın OTP algılama özelliği çalışmaz.</strong></p>
-      <ul>
-        <li><strong>Desteklenen Kaynaklar (<code>SourceRegistry</code>):</strong> SMS/mesajlaşma uygulamaları (Google Messages, Samsung Messages vb.), WhatsApp (<code>com.whatsapp</code>, <code>com.whatsapp.w4b</code>) ve desteklenen e-posta uygulamaları (Gmail, Outlook, Samsung Email vb.). Sosyal medya, oyun ve diğer desteklenmeyen uygulamaların bildirimleri taranmadan atlanır.</li>
-        <li><strong>Yalnızca Cihaz Üzerinde İşleme (<code>OtpParser</code>):</strong> Desteklenen bildirimlerin başlık (<code>EXTRA_TITLE</code>) ve metin alanları (<code>EXTRA_TEXT</code>, <code>EXTRA_BIG_TEXT</code>) yalnızca doğrulama kodu (OTP) ayrıştırmak amacıyla cihaz belleğinde (RAM) anlık olarak işlenir.</li>
-        <li><strong>OTP Dışındaki İçeriklerin Korunması:</strong> Bildirim gövdeleri, telefon numaraları, e-posta adresleri veya OTP dışındaki kişisel metinler hiçbir veritabanına veya kalıcı dosyaya kaydedilmez, başka amaçla kullanılmaz ve hiçbir sunucuya gönderilmez.</li>
-        <li><strong>Kaynak Mesaj Bütünlüğü:</strong> VERIQ kaynak uygulamalardaki (SMS, WhatsApp, Gmail, Outlook vb.) mesajların kendisini <strong>silmez, dışarı göndermez veya içeriğini değiştirmez</strong>.</li>
-        <li><strong>İsteğe Bağlı Otomatik Okundu İşaretleme (<code>NotificationMarkAsReadHelper</code>):</strong> Ayarlar ekranındaki <strong>Otomatik Okundu İşaretle</strong> (<code>auto_mark_as_read</code>) tercihi <strong>varsayılan olarak kapalıdır</strong>. Yalnızca kullanıcı bu ayarı manuel olarak açarsa ve algılanan OTP panoya başarıyla kopyalanırsa, kaynak bildirimde açıkça güvenli <code>Okundu</code> / <code>Mark as read</code> <code>PendingIntent</code> aksiyonu kontrol edilir ve yalnızca bir kez tetiklenir. Yanıtla (<code>Reply</code>), Arşivle (<code>Archive</code>), Sil (<code>Delete</code>) veya Okunmadı (<code>Unread</code>) aksiyonları kesinlikle çalıştırılmaz; takip anahtarları yalnızca RAM içi 128 kapasiteli kümede tutulur.</li>
-        <li><strong>VERIQ Bildirim İşlemleri (<code>CopyOtpReceiver</code>):</strong> VERIQ bildirimlerindeki <strong>Bildirimi Kapat</strong> yalnızca ilgili VERIQ bildirimini kapatır; <strong>Kopyala</strong> yalnızca o bildirime ait OTP kodunu tekrar panoya yazar. İkisi de kaynak uygulamalara veya VERIQ OTP geçmişine dokunmaz.</li>
-      </ul>
-
-      <h3>3. Pano (Clipboard) Kullanımı</h3>
-      <ul>
-        <li><strong>Panoya Yazma (<code>OtpClipboardHelper</code>):</strong> Algılanan OTP kodu <strong>Otomatik Kopyalama</strong> (<code>auto_copy</code>) ayarı açıksa veya kullanıcı Ana Sayfa'daki / VERIQ bildirimindeki <strong>Kopyala</strong> butonuna dokunursa <code>ClipboardManager.setPrimaryClip</code> ile panoya yazılır.</li>
-        <li><strong>Otomatik Pano Temizleme ve Pano Verilerinin Korunması:</strong> Kullanıcının seçtiği süre dolduğunda (<code>30 Saniye</code>, <code>1 Dakika</code>, <code>5 Dakika</code>; <code>Kapalı</code> seçeneğinde zamanlayıcı çalışmaz) VERIQ, kullanıcının bu sürede panoya kopyaladığı başka kişisel verileri yanlışlıkla silmemek için bellek içi eşitlik kontrolü amacıyla <code>ClipboardManager.primaryClip</code> değerini okuyup son kopyalanan OTP koduyla karşılaştırır. Panoda farklı bir içerik varsa panoya hiç dokunulmaz; okunan diğer kullanıcı verileri asla incelenmez, saklanmaz, loglanmaz veya sunucuya gönderilmez. Yalnızca panoda hâlâ aynı OTP kodu duruyorsa pano boşaltılır (<code>""</code>).</li>
-        <li><strong>Android Sistem Davranışları:</strong> Android 10+ sürümlerinde uygulama arka plandayken sistem pano erişimini kısıtlayabilir; Android 12+ (API 31+) sürümlerinde ise sistem pano erişimi sırasında ekranda sistem pano bildirimi gösterebilir. VERIQ kısıtlama durumlarında çökmeden hatayı güvenle yoksayar.</li>
-        <li><strong>Hassas İçerik İşareti ve Sahiplik Takibi (1.6.0):</strong> Kopyalanan kod, Android 13+ klavye/pano önizlemesinde gizlenmesi için hassas içerik olarak işaretlenir. Android 10+ arka planda pano içeriğinin okunmasını engellediğinde VERIQ içerik okumaz; yalnızca kendi kopyasından sonra pano değişikliği algılanmadıysa panoyu temizler. Sistem bu değişiklik bildirimini arka planda geciktirebileceği için nadiren o sırada kopyalanmış başka bir içerik de temizlenebilir.</li>
-        <li><strong>Son Kod Süresi (1.6.0):</strong> Ana Sayfa'da gösterilen son kod, pano temizleme süresi kadar (en fazla 10 dakika) saklanır; süre dolunca kalıcı depodan silinir. Pano otomatik kopyalama kapalıysa bildirim ve titreşim yine çalışır, kod yalnızca Kopyala'ya dokunulunca panoya yazılır.</li>
-        <li><strong>Android 15+ Hassas Bildirim Koruması:</strong> Sistem bazı doğrulama kodu bildirimlerinin içeriğini diğer uygulamalardan gizler; VERIQ bu kodları okuyamaz. Bu durumda yalnızca cihazda bir sayaç ve son algılama zamanı tutulur (içerik veya kod tutulmaz) ve İzinler ekranında bilgi kartı gösterilir. Klasik bildirim teması, kilit ekranında hassas içeriği gizleme ayarınız açıksa kodu göstermez.</li>
-      </ul>
-
-      <h3>4. OTP Geçmişi ve Yerel Depolama</h3>
-      <p>VERIQ tüm kalıcı tercihlerini ve yerel kayıtlarını <strong>Android Jetpack Preferences DataStore</strong> (<code>otp_clipboard_settings.preferences_pb</code>) içinde yalnızca kullanıcının kendi cihazındaki uygulama özel depolama alanında tutar:</p>
-      <ul>
-        <li><strong>OTP Geçmişi (<code>otp_history_entries</code>):</strong> Güvenlik gerekçesiyle yalnızca algılama zaman damgasını (<code>timestampMs</code>), kaynak kategorisini (<code>SMS</code>, <code>WHATSAPP</code>, <code>EMAIL</code>) ve işlem durumunu (<code>COPIED</code>, <code>AUTO_PASTED</code>, <code>DETECTED</code>) saklar (en fazla <code>200</code> kayıt; saklama süresi <code>1 Gün</code>, <code>7 Gün</code>, <code>30 Gün</code> veya <code>Süresiz</code>). <strong>OTP geçmişinde gerçek doğrulama kodları veya mesaj içerikleri saklanmaz.</strong></li>
-        <li><strong>Son Algılanan OTP (<code>last_otp_code</code>, <code>last_otp_source</code>, <code>last_otp_timestamp</code>):</strong> Ana Sayfa kartında görüntüleme ve manuel yeniden kopyalama için yerel DataStore'da tutulur; kullanıcı Ana Sayfa'daki <strong>Temizle</strong> butonuna dokunduğunda silinir.</li>
-        <li><strong>Kullanıcı Tercihleri:</strong> <code>auto_copy</code>, <code>show_notification</code>, <code>vibration</code>, <code>auto_mark_as_read</code>, <code>clear_timeout</code>, <code>sms_enabled</code>, <code>whatsapp_enabled</code>, <code>email_enabled</code>, <code>daily_count</code>, <code>last_count_day</code>, <code>history_retention_days</code>, <code>has_seen_disclaimer</code> ve <code>has_accepted_notification_disclosure</code> yalnızca cihaz içinde tutulur.</li>
-        <li><strong>Sunucuya Aktarım Yokluğu:</strong> DataStore'da tutulan hiçbir OTP geçmişi kaydı, ayar veya yerel veri hiçbir sunucuya ya da üçüncü tarafa gönderilmez.</li>
-        <li><strong>Bulut Yedekleme ve Aktarım Engeli:</strong> <code>android:allowBackup="false"</code>, <code>backup_rules.xml</code> ve <code>data_extraction_rules.xml</code> ile Cloud Backup ve Device-to-Device Transfer tamamen kapatılmıştır.</li>
-        <li><strong>Verilerin Silinmesi:</strong> Ana Sayfa &gt; <strong>Temizle</strong> son kodu sıfırlar; Geçmiş &gt; <strong>Tüm Geçmişi Temizle</strong> geçmişi siler; Android Sistem Ayarları üzerinden <strong>Uygulama Verilerini Temizle</strong> veya <strong>uygulama kaldırma</strong> tüm yerel DataStore verilerini kalıcı olarak siler.</li>
-      </ul>
-
-      <h3>5. GitHub Üzerinden Uzaktan Sürüm Kontrolü</h3>
-      <p>VERIQ <code>AndroidManifest.xml</code> dosyasında yalnızca uzaktan minimum sürüm doğrulaması amacıyla <code>android.permission.INTERNET</code> ve <code>android.permission.ACCESS_NETWORK_STATE</code> izinlerini kullanır (<code>AppVersionChecker.kt</code>):</p>
-      <ul>
-        <li>Açılışta ve arka plandan ön plana dönüşlerde (<code>ON_RESUME</code>) <code>ConnectivityManager</code> ile bağlantı kontrol edilir ve şu resmi adrese önbelleksiz HTTPS <code>GET</code> isteği atılır: <code>https://raw.githubusercontent.com/fluidgalaxylabs-dotcom/fluid-galaxy-veriq/main/docs/version.json</code></li>
-        <li>Sunucudan yalnızca <code>{"minimumVersionCode": &lt;sayı&gt;}</code> okunup uygulamanın yüklü <code>versionCode</code> değeriyle bellekte karşılaştırılır.</li>
-        <li>Bu istekte <strong>hiçbir kullanıcı verisi, bildirim metni, OTP kodu, cihaz kimliği veya analitik verisi gönderilmez</strong>; yanıt DataStore'a kaydedilmez.</li>
-        <li>Sürüm kontrolü uygulamayı engellemez: internet yoksa veya doğrulama alınamazsa uygulama normal çalışır; yalnızca sunucu daha yeni bir minimum sürüm bildirirse güncelleme istemi gösterilir. Başarılı kontrol yaklaşık 20 dakika tekrarlanmaz.</li>
-      </ul>
-
-      <h3>6. Üçüncü Taraf Kütüphaneler ve SDK'lar</h3>
-      <p><code>gradle/libs.versions.toml</code> ve <code>app/build.gradle.kts</code> incelemesine göre projede yalnızca Kotlin ve resmi Android Jetpack kütüphaneleri (<code>Core KTX</code>, <code>Lifecycle</code>, <code>Activity Compose</code>, <code>Compose / Material3</code>, <code>DataStore Preferences</code>, <code>Palette</code> (marka rengi yalnızca cihazda uygulama simgesinden), <code>Material Icons Extended</code>) kullanılmaktadır. <strong>Üçüncü taraf reklam, analitik, telemetri veya hata izleme (crash reporting) SDK'sı bulunmamaktadır.</strong></p>
-
-      <h3>7. İzin Yönetimi ve İletişim</h3>
-      <p>Kullanıcı dilediği zaman <strong>İzin Merkezi</strong>, <strong>Ayarlar</strong> veya Android Sistem Ayarları üzerinden Bildirim Erişimi, Bildirim Gösterme (<code>POST_NOTIFICATIONS</code>) ve isteğe bağlı Pil Optimizasyonu ayarlarını yönetebilir.</p>
-      <ul>
-        <li><strong>Geliştirici / Şirket:</strong> Fluid Galaxy Labs</li>
-        <li><strong>Resmi İletişim ve Destek E-postası:</strong> <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></li>
-      </ul>
-    </section>
-
-    <!-- ENGLISH SECTION -->
-    <section id="content-en" class="policy-card is-hidden" lang="en">
-      <h2>VERIQ – Privacy Policy</h2>
-
-      <h3>1. Application and Developer Information</h3>
-      <ul>
-        <li><strong>Application Name:</strong> VERIQ</li>
-        <li><strong>Application ID (<code>applicationId</code>):</strong> <code>com.fluidgalaxy.codeflow</code></li>
-        <li><strong>Developer / Company:</strong> Fluid Galaxy Labs</li>
-        <li><strong>Official Contact and Support Email:</strong> <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></li>
-        <li><strong>Version:</strong> <code>1.6.0</code> (<code>versionCode: 9</code>)</li>
-      </ul>
-
-      <h3>2. Notification Access and OTP Detection</h3>
-      <p>VERIQ accesses only user-authorized notifications through Android <strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>)</strong> via <code>OtpNotificationListenerService</code>. <strong>Without Notification Access permission, VERIQ's notification-based OTP detection cannot function.</strong></p>
-      <ul>
-        <li><strong>Supported Sources (<code>SourceRegistry</code>):</strong> SMS/messaging apps (Google Messages, Samsung Messages, etc.), WhatsApp (<code>com.whatsapp</code>, <code>com.whatsapp.w4b</code>), and supported email apps (Gmail, Outlook, Samsung Email, etc.). Notifications from social media, games, and other unsupported apps are skipped without scanning.</li>
-        <li><strong>Strictly On-Device Processing (<code>OtpParser</code>):</strong> Notification titles (<code>EXTRA_TITLE</code>) and text fields (<code>EXTRA_TEXT</code>, <code>EXTRA_BIG_TEXT</code>) of supported apps are processed transiently in device memory (RAM) solely to extract verification codes (OTP).</li>
-        <li><strong>Protection of Non-OTP Content:</strong> Notification bodies, phone numbers, email addresses, and non-OTP personal messages are never saved to any database or persistent file, used for any other purpose, or sent to any external server.</li>
-        <li><strong>Source Message Integrity:</strong> VERIQ does <strong>not delete, forward, or modify</strong> the original messages in source apps (SMS, WhatsApp, Gmail, Outlook, etc.).</li>
-        <li><strong>Optional Auto Mark as Read (<code>NotificationMarkAsReadHelper</code>):</strong> The <strong>Otomatik Okundu İşaretle</strong> (<code>auto_mark_as_read</code>) setting is <strong>disabled by default</strong>. Only when manually enabled by the user—and only after an OTP is detected and copied to the clipboard—does VERIQ inspect notification actions for an explicit, safe <code>Okundu</code> / <code>Mark as read</code> <code>PendingIntent</code> and invoke it once. Actions such as Reply, Archive, Delete, or Unread are strictly rejected; volatile tracking keys stay in RAM (<code>128</code> max capacity).</li>
-        <li><strong>VERIQ Notification Actions (<code>CopyOtpReceiver</code>):</strong> On VERIQ's own OTP notification, <strong>Bildirimi Kapat</strong> cancels only that VERIQ notification, and <strong>Kopyala</strong> copies only that notification's OTP code again. Neither alters source app notifications or OTP history.</li>
-      </ul>
-
-      <h3>3. Clipboard Usage</h3>
-      <ul>
-        <li><strong>Writing to Clipboard (<code>OtpClipboardHelper</code>):</strong> Detected OTP codes are written to the clipboard via <code>ClipboardManager.setPrimaryClip</code> when <strong>Auto Copy</strong> (<code>auto_copy</code>) is enabled or when the user taps <strong>Kopyala</strong> on the Home screen or VERIQ notification.</li>
-        <li><strong>Auto-Clear Protection and Other Clipboard Data:</strong> When the configured timeout expires (<code>30s</code>, <code>1m</code>, <code>5m</code>; inactive when set to <code>Off</code>), VERIQ compares <code>ClipboardManager.primaryClip</code> in memory strictly for equality against the last copied OTP code (<code>currentClipboardText == code</code>) so unrelated user-copied content is never erased. If different data is on the clipboard, VERIQ leaves it untouched; other clipboard data is never inspected, stored, logged, or sent externally. Only when the same OTP code remains is the clipboard cleared (<code>""</code>).</li>
-        <li><strong>Android System Behavior:</strong> Background clipboard restrictions on Android 10+ and system clipboard access alerts on Android 12+ (API 31+) may apply depending on OS version; VERIQ catches restrictions safely without crashing.</li>
-        <li><strong>Sensitive Flag and Ownership Tracking (1.6.0):</strong> The copied code is flagged as sensitive so Android 13+ keyboard/clipboard previews hide it. When Android 10+ blocks reading the clipboard in the background, VERIQ reads nothing and clears the clipboard only if no clipboard change was observed after its own copy. Because the system may delay that change signal in the background, content copied at that moment may rarely be cleared as well.</li>
-        <li><strong>Last Code Lifetime (1.6.0):</strong> The last code shown on the Home screen is kept only for the clipboard-clear duration (at most 10 minutes) and is then removed from storage. With Auto Copy off, the notification and vibration still work; the code is written to the clipboard only when you tap Copy.</li>
-        <li><strong>Android 15+ Sensitive Notification Protection:</strong> The system hides the content of some verification-code notifications from other apps, so VERIQ cannot read those codes. In that case only an on-device counter and last-seen time are kept (no content or code), and an info card is shown on the Permissions screen. In the classic notification theme the code is not shown on the lock screen when your lock-screen setting hides sensitive content.</li>
-      </ul>
-
-      <h3>4. OTP History and Local Storage</h3>
-      <p>VERIQ stores all persistent preferences and local records strictly on the user's device inside <strong>Android Jetpack Preferences DataStore</strong> (<code>otp_clipboard_settings.preferences_pb</code>):</p>
-      <ul>
-        <li><strong>OTP History (<code>otp_history_entries</code>):</strong> For security, stores only the timestamp (<code>timestampMs</code>), source category (<code>SMS</code>, <code>WHATSAPP</code>, <code>EMAIL</code>), and status (<code>COPIED</code>, <code>AUTO_PASTED</code>, <code>DETECTED</code>), capped at <code>200</code> entries and pruned per retention settings (<code>1 Day</code>, <code>7 Days</code>, <code>30 Days</code>, or <code>Unlimited</code>). <strong>Actual verification codes and message contents are never saved in OTP history.</strong></li>
-        <li><strong>Last Detected OTP (<code>last_otp_code</code>, <code>last_otp_source</code>, <code>last_otp_timestamp</code>):</strong> Stored locally in DataStore solely to display and re-copy the latest code on the Home card; cleared immediately when tapping <strong>Temizle</strong>.</li>
-        <li><strong>User Preferences:</strong> <code>auto_copy</code>, <code>show_notification</code>, <code>vibration</code>, <code>auto_mark_as_read</code>, <code>clear_timeout</code>, <code>sms_enabled</code>, <code>whatsapp_enabled</code>, <code>email_enabled</code>, <code>daily_count</code>, <code>last_count_day</code>, <code>history_retention_days</code>, <code>has_seen_disclaimer</code>, and <code>has_accepted_notification_disclosure</code> remain strictly local.</li>
-        <li><strong>No Server Transmission:</strong> As verified in source code, none of the OTP history records, preferences, or local DataStore files are ever sent to any server or third party.</li>
-        <li><strong>Backups &amp; Transfer Disabled:</strong> <code>android:allowBackup="false"</code>, <code>backup_rules.xml</code>, and <code>data_extraction_rules.xml</code> disable Cloud Backup and Device-to-Device Transfer.</li>
-        <li><strong>Data Deletion:</strong> Home &gt; <strong>Temizle</strong> resets the last code; History &gt; <strong>Tüm Geçmişi Temizle</strong> deletes all history; Android System Settings ("Clear storage") or uninstalling VERIQ permanently removes all local DataStore data.</li>
-      </ul>
-
-      <h3>5. Remote Minimum Version Check via GitHub</h3>
-      <p>VERIQ declares <code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code> in <code>AndroidManifest.xml</code> solely for minimum version verification (<code>AppVersionChecker.kt</code>):</p>
-      <ul>
-        <li>At startup and on foreground resume (<code>ON_RESUME</code>), VERIQ checks network availability via <code>ConnectivityManager</code> and sends an uncached HTTPS <code>GET</code> request to: <code>https://raw.githubusercontent.com/fluidgalaxylabs-dotcom/fluid-galaxy-veriq/main/docs/version.json</code></li>
-        <li>Only <code>{"minimumVersionCode": &lt;integer&gt;}</code> is parsed and compared in memory against the installed app <code>versionCode</code>.</li>
-        <li><strong>No user data, notification text, OTP code, device identifier, or analytics payload is transmitted</strong>, and the response is never persisted to DataStore.</li>
-        <li>The version check never blocks the app: without internet or a valid response the app keeps working; an update prompt appears only if the server reports a newer minimum version. A successful check is not repeated for about 20 minutes.</li>
-      </ul>
-
-      <h3>6. Third-Party Libraries and SDKs</h3>
-      <p>Per <code>gradle/libs.versions.toml</code> and <code>app/build.gradle.kts</code>, VERIQ uses only Kotlin and official Android Jetpack libraries (<code>Core KTX</code>, <code>Lifecycle</code>, <code>Activity Compose</code>, <code>Compose / Material3</code>, <code>DataStore Preferences</code>, <code>Palette</code> (on-device brand colour from app icons), <code>Material Icons Extended</code>). <strong>No advertising, analytics, telemetry, or crash-reporting SDK is included.</strong></p>
-
-      <h3>7. Permission Controls &amp; Contact</h3>
-      <p>Users can manage Notification Access, Post Notifications (<code>POST_NOTIFICATIONS</code>), and optional Battery Optimization settings anytime via VERIQ or Android System Settings.</p>
-      <ul>
-        <li><strong>Developer / Company:</strong> Fluid Galaxy Labs</li>
-        <li><strong>Official Contact and Support Email:</strong> <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <script>
-    (function () {
-      var copy = {
-        tr: {
-          title: "VERIQ – Gizlilik Politikası",
-          subtitle: "VERIQ Android uygulamasının gerçek kaynak kodu davranışı incelenerek hazırlanmış resmi gizlilik politikası.",
-          appLabel: "Uygulama ve Kimlik",
-          devLabel: "Geliştirici / Şirket",
-          emailLabel: "Resmi İletişim ve Destek"
-        },
-        en: {
-          title: "VERIQ – Privacy Policy",
-          subtitle: "Official privacy policy verified directly against the actual source code behavior of VERIQ.",
-          appLabel: "Application & ID",
-          devLabel: "Developer / Company",
-          emailLabel: "Official Contact & Support"
-        }
-      };
-
-      window.setLanguage = function (lang) {
-        var isEn = lang === "en";
-        var trSection = document.getElementById("content-tr");
-        var enSection = document.getElementById("content-en");
-        var btnTr = document.getElementById("btn-tr");
-        var btnEn = document.getElementById("btn-en");
-        var strings = isEn ? copy.en : copy.tr;
-
-        trSection.classList.toggle("is-hidden", isEn);
-        enSection.classList.toggle("is-hidden", !isEn);
-        btnTr.setAttribute("aria-pressed", String(!isEn));
-        btnEn.setAttribute("aria-pressed", String(isEn));
-        document.documentElement.lang = isEn ? "en" : "tr";
-
-        document.getElementById("header-title").textContent = strings.title;
-        document.getElementById("header-subtitle").textContent = strings.subtitle;
-        document.getElementById("meta-app-label").textContent = strings.appLabel;
-        document.getElementById("meta-dev-label").textContent = strings.devLabel;
-        document.getElementById("meta-email-label").textContent = strings.emailLabel;
-      };
-    })();
-  </script>
+<div class="wrap">
+<div class="top"><img src="veriq-icon.png" alt="" width="44" height="44"><div class="brand">VERIQ<small>Fluid Galaxy Labs</small></div>
+<div class="lang"><a href="#tr-gizlilik" data-to="tr" lang="tr" aria-label="Türkçe">TR</a><a href="#en-privacy" data-to="en" lang="en" aria-label="English">EN</a></div></div>
+<nav class="tabs" lang="tr" data-lang="tr" aria-label="Bölümler"><a href="#tr-gizlilik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.6v5.6c0 4.4-2.9 7.9-7 9.8-4.1-1.900-7-5.400-7-9.800V5.600z"/></svg><span>Gizlilik</span></a><a href="#tr-kvkk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z M14 3v4h4 M10 12h5 M10 16h5"/></svg><span>KVKK</span></a><a href="#tr-izinler"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8 M16 7l3 3"/></svg><span>İzinler</span></a><a href="#tr-silme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14 M10 7V4h4v3 M7 7l1 13h8l1-13 M10.500 11v5 M13.500 11v5"/></svg><span>Veri silme</span></a></nav><nav class="tabs" lang="en" data-lang="en" aria-label="Sections"><a href="#en-privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.6v5.6c0 4.4-2.9 7.9-7 9.8-4.1-1.900-7-5.400-7-9.800V5.600z"/></svg><span>Privacy</span></a><a href="#en-kvkk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z M14 3v4h4 M10 12h5 M10 16h5"/></svg><span>KVKK</span></a><a href="#en-permissions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8 M16 7l3 3"/></svg><span>Permissions</span></a><a href="#en-deletion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14 M10 7V4h4v3 M7 7l1 13h8l1-13 M10.500 11v5 M13.500 11v5"/></svg><span>Deletion</span></a></nav>
+<main><article class="pane" id="tr-gizlilik" lang="tr" data-lang="tr"><header><h1 tabindex="-1">Gizlilik politikası</h1><p class="sub">VERIQ’in hangi veriye eriştiği, neyi sakladığı ve neyi asla göndermediği.</p></header><section class="card"><div class="cardhead"><h2>Kısaca</h2><span class="chip">Özet</span></div><ul class="status"><li><span class="dot g"></span><span class="k">Mesaj içeriği</span><span class="v g">Kaydedilmez</span></li><li><span class="dot g"></span><span class="k">Doğrulama kodu</span><span class="v g">En fazla 10 dakika, telefonunuzda</span></li><li><span class="dot g"></span><span class="k">Reklam, analitik, hesap</span><span class="v g">Yok</span></li><li><span class="dot y"></span><span class="k">İnternet bağlantısı</span><span class="v y">Yalnızca sürüm kontrolü</span></li></ul></section><p class="label">Uygulamanın eriştikleri</p><section class="card"><h2>Bildirimler</h2><p>VERIQ, doğrulama kodlarını bulmak için sizin verdiğiniz bildirim erişimini kullanır. Bu erişim olmadan kod algılama çalışmaz.</p><ul><li><strong>Hangi uygulamalar:</strong> SMS ve mesajlaşma uygulamaları, WhatsApp ve e-posta uygulamaları. Bunların dışındaki uygulamaların bildirim içeriği okunmaz.</li><li><strong>Ne okunur:</strong> Bildirimin başlığı, gönderen adı ve metni. SMS kutunuza, WhatsApp sohbetlerinize veya e-posta hesabınıza erişilmez.</li><li><strong>Nerede işlenir:</strong> Yalnızca telefonunuzun belleğinde. Mesaj metni kaydedilmez ve hiçbir yere gönderilmez.</li><li><strong>Nerede görünür:</strong> Kod bulunduğunda VERIQ kendi bildiriminde kodu, göndereni ve kaynağı gösterir. Kilit ekranınız hassas içeriği gizliyorsa kod orada görünmez.</li></ul><p>SMS, WhatsApp ve e-posta kaynaklarını Ayarlar’dan ayrı ayrı kapatabilirsiniz. VERIQ mesajlarınızı silmez, değiştirmez veya iletmez. “Otomatik Okundu İşaretle” ayarı başlangıçta kapalıdır; açarsanız yalnızca bildirimdeki “Okundu” düğmesi çalıştırılır.</p><p>Android 15 ve üzeri bazı kod bildirimlerini diğer uygulamalardan gizler. VERIQ bunları okuyamaz; yalnızca kaç kez olduğunu ve son zamanını telefonunuzda tutar.</p></section><section class="card"><h2>Pano</h2><p>Otomatik Kopyalama açıksa veya Kopyala’ya dokunursanız kod panoya yazılır. Seçtiğiniz süre dolunca (30 saniye, 1 dakika veya 5 dakika) pano temizlenir. Süreyi “Kapalı” yaparsanız kod panoda kalır.</p><p>Temizlemeden önce VERIQ, başka bir şeyi silmemek için panodaki içeriğin hâlâ aynı kod olup olmadığına bakar. Okuduğu içeriği saklamaz ve göndermez. Android arka planda bu kontrole izin vermediğinde, o sırada kopyaladığınız başka bir içerik nadiren temizlenebilir.</p></section><section class="card"><h2>Yüklü uygulamalar</h2><p>Bildirimde doğru simgeyi gösterebilmek için VERIQ, sabit bir listedeki 15 uygulamanın (bankalar, operatörler ve alışveriş uygulamaları gibi) telefonunuzda yüklü olup olmadığına bakabilir. Tüm uygulama listenizi okumaz; sonuç telefonunuzdan çıkmaz.</p></section><p class="label">Saklama ve paylaşma</p><section class="card"><h2>Telefonunuzda saklananlar</h2><div class="rows"><div class="row"><div class="rowhead"><h3>Son kod</h3><span class="tag">En fazla 10 dakika</span></div><p>Ana Sayfa’da göstermek için tutulur. Pano süresi kadar, en fazla 10 dakika sonra silinir. Android arka plan işlerini ertelerse silme biraz gecikebilir. Kodun kaynağı ve saati, siz Temizle’ye dokunana veya yeni kod gelene kadar kalır.</p></div><div class="row"><div class="rowhead"><h3>Geçmiş</h3><span class="tag">7 gün</span></div><p>Yalnızca saat, kaynak (SMS, WhatsApp, e-posta) ve işlem durumu. Kod ve mesaj metni geçmişe yazılmaz. Süreyi 1, 7, 30 gün veya süresiz seçebilirsiniz; en fazla 200 kayıt tutulur.</p></div><div class="row"><div class="rowhead"><h3>Ayarlar ve sayaçlar</h3><span class="tag">Kaldırana kadar</span></div><p>Dil, tema, ses, titreşim, kaynak tercihleri, izin ekranı durumu, günlük kod sayısı ve pano temizleme zamanı gibi uygulama kayıtları.</p></div></div><p>Bu kayıtlar uygulamaya özel alanda durur ve bulut yedeğine ya da yeni telefona aktarıma dahil edilmez.</p></section><section class="card"><h2>İnternete çıkan tek istek</h2><p>VERIQ açılırken ve öne geldiğinde GitHub’daki küçük bir dosyadan en düşük desteklenen sürümü okur. Başarılı kontrol yaklaşık 20 dakika tekrarlanmaz. Bağlantı HTTPS ile şifrelidir.</p><p>Bu istekte mesaj, kod, geçmiş veya ayar bulunmaz. Her internet bağlantısında olduğu gibi GitHub, IP adresinizi ve isteğin teknik bilgisini (Android sürümü ve telefon modeli gibi) görebilir. Biz bu bilgileri almayız. GitHub’ın kullanımı <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">kendi gizlilik bildirimine</a> tabidir.</p></section><section class="card"><h2>Paylaşım ve üçüncü taraflar</h2><p>Verilerinizi satmayız ve reklam için kullanmayız. Uygulamada reklam, analitik veya çökme raporu aracı yoktur.</p><p>Ayarlar’daki diğer uygulamalarımıza dokunursanız Google Play açılır. Bağlantı, ziyaretin VERIQ’ten geldiğini belirtir; sizin hakkınızda bilgi içermez.</p></section><p class="label">Diğer konular</p><section class="card"><h2>Güvenlik</h2><p>Mesajlar yalnızca bellekte işlenir, kod kısa süre tutulur, kopyalanan kod Android 13 ve üzerinde önizlemede gizlenir ve yedekleme kapalıdır. Panodaki bir içeriği telefonunuzdaki klavye gibi bazı uygulamalar da görebilir; bu yüzden pano temizlemeyi açık tutmanızı öneririz.</p></section><section class="card"><h2>Çocuklar</h2><p>VERIQ hesap açtırmaz, yaş veya kimlik sormaz; bu yüzden kullananların yaşını bilmeyiz. Bir çocuk bize e-posta gönderdiyse ebeveyni silinmesini isteyebilir.</p></section><section class="card"><h2>Değişiklikler ve iletişim</h2><p>Uygulamanın veriyle yaptığı iş değişirse bu sayfa ve yürürlük tarihi güncellenir. Gizlilikle ilgili sorularınız için bize yazabilirsiniz.</p><p>VERIQ’i, Fluid Galaxy Labs adını kullanan bireysel bir geliştirici hazırlar ve yayımlar. Bu ad bir şirketi veya ayrı bir tüzel kişiyi göstermez. KVKK veya GDPR kapsamında geçerli bir başvuru yaptığınızda resmî kimlik bilgilerini e-postayla paylaşırız.</p><dl class="facts"><dt>Uygulama</dt><dd>VERIQ (com.fluidgalaxy.codeflow)</dd><dt>Geliştirici</dt><dd>Fluid Galaxy Labs (bireysel geliştirici), Türkiye</dd><dt>E-posta</dt><dd><a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></dd><dt>Yürürlük</dt><dd>30 Aralık 2026</dd></dl></section></article><article class="pane" id="tr-kvkk" lang="tr" data-lang="tr"><header><h1 tabindex="-1">KVKK aydınlatma metni</h1><p class="sub">6698 sayılı Kanun’un 10. maddesine göre, bize ulaşan kişisel veriler hakkında bilgilendirme.</p></header><section class="card"><div class="cardhead"><h2>Kısaca</h2><span class="chip">KVKK</span></div><ul class="status"><li><span class="dot g"></span><span class="k">Kodlar ve mesajlar</span><span class="v g">Bize ulaşmaz</span></li><li><span class="dot g"></span><span class="k">Uygulama ayarları ve geçmiş</span><span class="v g">Bize ulaşmaz</span></li><li><span class="dot y"></span><span class="k">Bize yazdığınız e-posta</span><span class="v y">İşlenir</span></li><li><span class="dot y"></span><span class="k">Google Play yorumunuz</span><span class="v y">İşlenir</span></li></ul></section><section class="card"><h2>Veri sorumlusu</h2><p>VERIQ’i, Fluid Galaxy Labs adını kullanan bireysel bir geliştirici hazırlar ve yayımlar. Bu ad bir şirketi veya ayrı bir tüzel kişiyi göstermez. KVKK veya GDPR kapsamında geçerli bir başvuru yaptığınızda resmî kimlik bilgilerini e-postayla paylaşırız.</p><dl class="facts"><dt>Geliştirici</dt><dd>Fluid Galaxy Labs (bireysel geliştirici), Türkiye</dd><dt>E-posta</dt><dd><a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></dd></dl></section><p class="label">İşlediğimiz veriler</p><section class="card"><h2>Bize e-posta gönderirseniz</h2><dl class="facts"><dt>Veri</dt><dd>E-posta adresiniz, görünen adınız, mesajınız ve ekleriniz</dd><dt>Amaç</dt><dd>Sorunuzu yanıtlamak ve bildirdiğiniz sorunu çözmek</dd><dt>Hukuki sebep</dt><dd>Meşru menfaat (KVKK m. 5/2-f)</dd><dt>Süre</dt><dd>Talebiniz sonuçlanana kadar. Yasal bir saklama gereği yoksa sonra silinir; daha erken silinmesini de isteyebilirsiniz.</dd></dl><p>Lütfen doğrulama kodu, parola veya sağlık bilgisi gibi hassas bilgileri e-postayla göndermeyin.</p></section><section class="card"><h2>Google Play’de yorum yazarsanız</h2><dl class="facts"><dt>Veri</dt><dd>Google Play’in bize gösterdiği adınız, puanınız, yorumunuz ve cihaz ile sürüm bilgisi</dd><dt>Amaç</dt><dd>Yorumu yanıtlamak ve uygulamayı düzeltmek</dd><dt>Hukuki sebep</dt><dd>Meşru menfaat (KVKK m. 5/2-f)</dd><dt>Süre</dt><dd>Yorum Google Play’de kaldığı sürece. Yorumunuzu Google Play’den silebilirsiniz.</dd></dl></section><section class="card"><h2>KVKK başvurusu yaparsanız</h2><dl class="facts"><dt>Veri</dt><dd>Başvurunuzdaki kimlik ve iletişim bilgileri ile talebiniz</dd><dt>Amaç</dt><dd>Başvuruyu incelemek ve yanıtlamak</dd><dt>Hukuki sebep</dt><dd>Hukuki yükümlülük (KVKK m. 5/2-ç) ve bir hakkın korunması (m. 5/2-e)</dd><dt>Süre</dt><dd>Başvuru sonuçlanana ve olası bir uyuşmazlık için gereken yasal süre dolana kadar</dd></dl></section><p class="label">Aktarım ve toplama</p><section class="card"><h2>Verinin toplanması ve aktarımı</h2><p>Bu verileri doğrudan sizden, e-posta ve Google Play üzerinden elektronik ortamda, tamamen veya kısmen otomatik yolla alırız.</p><p>E-postalar Google’ın Gmail hizmetinde, yorumlar Google Play’de tutulur. Google’ın sunucuları yurt dışında olabilir; bu nedenle bize yazdığınızda verileriniz e-posta hizmetinin sağlanması amacıyla yurt dışına aktarılabilir. Bunun dışında yalnızca kanunen zorunluysa yetkili kurumlarla paylaşırız.</p></section><section class="card"><h2>Telefonunuzda kalan veriler</h2><p>Bildirim içeriği, kodlar, geçmiş ve ayarlar telefonunuzda işlenir ve bize gelmez. Bu yüzden bunları göremeyiz, size gönderemeyiz veya sizin adınıza silemeyiz. Nasıl sileceğiniz <a href="#tr-silme">Veri silme</a> sekmesinde yazar.</p><p>Sürüm kontrolünde GitHub’ın görebildiği teknik bilgiler <a href="#tr-gizlilik">Gizlilik</a> sekmesinde açıklanır; bu bilgiler bize ulaşmaz.</p></section><p class="label">Haklarınız</p><section class="card"><h2>KVKK 11. madde</h2><ul><li>Kişisel verinizin işlenip işlenmediğini öğrenme ve bilgi isteme</li><li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme</li><li>Yurt içinde veya yurt dışında aktarıldığı kişileri bilme</li><li>Eksik veya yanlış verinin düzeltilmesini isteme</li><li>Şartları varsa silinmesini veya yok edilmesini isteme</li><li>Düzeltme ve silmenin, verinin aktarıldığı kişilere bildirilmesini isteme</li><li>Yalnızca otomatik sistemlerle yapılan analizle aleyhinize çıkan sonuca itiraz etme</li><li>Kanuna aykırı işleme nedeniyle zararınızın giderilmesini isteme</li></ul></section><section class="card"><h2>Nasıl başvurursunuz</h2><p>Talebinizi <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a> adresine yazın. En geç 30 gün içinde ücretsiz yanıtlarız; işlem ayrıca bir maliyet gerektirirse Kurul’un tarifesi uygulanabilir. Verinin size ait olduğunu doğrulamak için ek bilgi isteyebiliriz.</p><p>Yanıtı yetersiz bulursanız veya süresinde yanıt alamazsanız Kişisel Verileri Koruma Kurulu’na şikâyette bulunabilirsiniz.</p><dl class="facts"><dt>Yürürlük</dt><dd>30 Aralık 2026</dd></dl></section></article><article class="pane" id="tr-izinler" lang="tr" data-lang="tr"><header><h1 tabindex="-1">İzinler</h1><p class="sub">VERIQ’in istediği her izin, neden istediği ve nasıl kapatacağınız.</p></header><p class="label">Sizden istenenler</p><section class="card"><h2>Onayınıza bağlı izinler</h2><div class="rows"><div class="row"><div class="rowhead"><h3>Bildirim erişimi</h3><span class="tag">Kod algılama için gerekli</span></div><p>SMS, WhatsApp ve e-posta bildirimlerinde doğrulama kodunu bulur. Vermeden önce uygulama içinde ayrıca bilgilendirilirsiniz.</p></div><div class="row"><div class="rowhead"><h3>Bildirim gösterme</h3><span class="tag">İsteğe bağlı</span></div><p>Android 13 ve üzerinde, bulunan kodu bildirim olarak gösterir.</p></div><div class="row"><div class="rowhead"><h3>Pil optimizasyonu muafiyeti</h3><span class="tag">İsteğe bağlı</span></div><p>Android’in VERIQ’i arka planda durdurup kodları geciktirmesini önler. Veri erişimi sağlamaz.</p></div></div></section><p class="label">Kurulumla gelenler</p><section class="card"><h2>Diğer izinler</h2><div class="rows"><div class="row"><div class="rowhead"><h3>İnternet</h3><span class="tag">Sürüm kontrolü</span></div><p>Yalnızca GitHub’daki sürüm dosyasını okumak için.</p></div><div class="row"><div class="rowhead"><h3>Ağ durumu</h3><span class="tag">Sürüm kontrolü</span></div><p>İnternet yokken boşuna istek göndermemek için.</p></div><div class="row"><div class="rowhead"><h3>Titreşim</h3><span class="tag">Başlangıçta kapalı</span></div><p>Kod gelince titreşim vermek için; Ayarlar’dan açılır.</p></div></div></section><section class="card"><h2>VERIQ’in istemedikleri</h2><p>SMS okuma, rehber, konum, kamera, mikrofon, fotoğraf, dosya ve hesap erişimi istenmez.</p></section><section class="card"><h2>İzni geri almak</h2><p>VERIQ’te <strong>İzinler</strong> sekmesini veya telefonunuzda <strong>Ayarlar &gt; Uygulamalar &gt; VERIQ</strong> sayfasını açın. Bildirim erişimini kapattığınızda VERIQ yeni bildirimleri okuyamaz.</p></section></article><article class="pane" id="tr-silme" lang="tr" data-lang="tr"><header><h1 tabindex="-1">Veri silme</h1><p class="sub">Verileriniz telefonunuzda olduğu için silmek de sizin elinizde.</p></header><p class="label">Telefonunuzdaki veriler</p><section class="card"><h2>Uygulama içinden</h2><div class="rows"><div class="row"><div class="rowhead"><h3>Son kod</h3><span class="tag">Ana Sayfa</span></div><p>“Son Algılanan OTP” kartında <strong>Temizle</strong>’ye dokunun. Kod, kaynağı ve saati silinir.</p></div><div class="row"><div class="rowhead"><h3>Geçmiş</h3><span class="tag">Geçmiş</span></div><p><strong>Tüm Geçmişi Temizle</strong>’ye dokunun veya otomatik temizleme süresini kısaltın.</p></div></div></section><section class="card"><h2>Her şeyi silmek</h2><p>Telefonunuzda <strong>Ayarlar &gt; Uygulamalar &gt; VERIQ &gt; Depolama &gt; Verileri temizle</strong> yolunu izleyin veya VERIQ’i kaldırın. Bütün kayıtlar ve ayarlar silinir, geri getirilemez. Menü adları telefon markasına göre değişebilir.</p><p>VERIQ’te hesap olmadığı için silinecek bir hesap veya sunucu kaydı yoktur.</p></section><p class="label">Bize gönderdikleriniz</p><section class="card"><h2>E-postalar ve yorumlar</h2><p>E-postanızın silinmesi için <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a> adresine, yazdığınız adresten “veri silme” konulu bir mesaj gönderin. En geç 30 gün içinde yanıtlarız. Yasal olarak saklamamız gereken bir şey varsa bunu size bildiririz.</p><p>Google Play yorumunuzu Google Play’den kendiniz silebilirsiniz.</p></section></article><article class="pane" id="en-privacy" lang="en" data-lang="en"><header><h1 tabindex="-1">Privacy policy</h1><p class="sub">What VERIQ can access, what it keeps and what it never sends.</p></header><section class="card"><div class="cardhead"><h2>At a glance</h2><span class="chip">Summary</span></div><ul class="status"><li><span class="dot g"></span><span class="k">Message content</span><span class="v g">Not saved</span></li><li><span class="dot g"></span><span class="k">Verification code</span><span class="v g">Up to 10 minutes, on your phone</span></li><li><span class="dot g"></span><span class="k">Ads, analytics, accounts</span><span class="v g">None</span></li><li><span class="dot y"></span><span class="k">Internet connection</span><span class="v y">Version check only</span></li></ul></section><p class="label">What the app accesses</p><section class="card"><h2>Notifications</h2><p>VERIQ uses the notification access you grant to find verification codes. Code detection does not work without it.</p><ul><li><strong>Which apps:</strong> SMS and messaging apps, WhatsApp and email apps. The notification content of other apps is not read.</li><li><strong>What is read:</strong> The notification’s title, sender name and text. VERIQ has no access to your SMS inbox, WhatsApp chats or email account.</li><li><strong>Where it is processed:</strong> Only in your phone’s memory. Message text is not saved or sent anywhere.</li><li><strong>Where it appears:</strong> When a code is found, VERIQ shows the code, sender and source in its own notification. If your lock screen hides sensitive content, the code is not shown there.</li></ul><p>You can turn SMS, WhatsApp and email off separately in Settings. VERIQ does not delete, change or forward your messages. The auto mark as read setting is off by default; if you turn it on, VERIQ only triggers the notification’s own “Mark as read” button.</p><p>Android 15 and later hides some code notifications from other apps. VERIQ cannot read these; it only keeps a count and the last time on your phone.</p></section><section class="card"><h2>Clipboard</h2><p>A code is written to the clipboard if auto copy is on or if you tap Copy. The clipboard is cleared after the time you choose (30 seconds, 1 minute or 5 minutes). If you set this to Off, the code stays on the clipboard.</p><p>Before clearing, VERIQ checks whether the clipboard still holds the same code so that it does not erase something else. It does not keep or send what it reads. When Android blocks this check in the background, other content you copied in the meantime may rarely be cleared.</p></section><section class="card"><h2>Installed apps</h2><p>To show the right icon in a notification, VERIQ can check whether apps on a fixed list of 15 (such as banks, mobile operators and shopping apps) are installed. It does not read your full app list, and the result does not leave your phone.</p></section><p class="label">Storage and sharing</p><section class="card"><h2>Kept on your phone</h2><div class="rows"><div class="row"><div class="rowhead"><h3>Last code</h3><span class="tag">Up to 10 minutes</span></div><p>Kept to show on the Home screen. It is deleted after the clipboard time, at most 10 minutes. Deletion can be slightly late if Android delays background work. The code’s source and time stay until you tap Clear or a new code arrives.</p></div><div class="row"><div class="rowhead"><h3>History</h3><span class="tag">7 days</span></div><p>Only the time, source (SMS, WhatsApp, email) and status. Codes and message text are never written to history. You can choose 1, 7 or 30 days or unlimited; at most 200 entries are kept.</p></div><div class="row"><div class="rowhead"><h3>Settings and counters</h3><span class="tag">Until you uninstall</span></div><p>App records such as language, theme, sound, vibration, source choices, permission screen state, daily code count and clipboard clearing time.</p></div></div><p>These records stay in the app’s private storage and are excluded from cloud backup and transfer to a new phone.</p></section><section class="card"><h2>The only internet request</h2><p>When VERIQ opens or returns to the foreground, it reads the minimum supported version from a small file on GitHub. A successful check is not repeated for about 20 minutes. The connection is encrypted with HTTPS.</p><p>The request contains no messages, codes, history or settings. As with any internet connection, GitHub can see your IP address and technical request details (such as Android version and phone model). We do not receive these. GitHub’s use of them is covered by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its own privacy statement</a>.</p></section><section class="card"><h2>Sharing and third parties</h2><p>We do not sell your data or use it for advertising. The app contains no advertising, analytics or crash reporting tools.</p><p>Tapping one of our other apps in Settings opens Google Play. The link says that the visit came from VERIQ and contains no information about you.</p></section><p class="label">Other topics</p><section class="card"><h2>Security</h2><p>Messages are processed only in memory, codes are kept briefly, copied codes are hidden from previews on Android 13 and later, and backup is off. Some apps on your phone, such as your keyboard, may also see the clipboard, so we recommend keeping clipboard clearing on.</p></section><section class="card"><h2>Children</h2><p>VERIQ has no accounts and does not ask for age or identity, so we do not know the age of its users. If a child has emailed us, a parent can ask us to delete the email.</p></section><section class="card"><h2>Changes and contact</h2><p>If the way the app handles data changes, we update this page and its effective date. You can write to us with any privacy question.</p><p>VERIQ is made and published by an individual developer using the name Fluid Galaxy Labs. The name does not refer to a company or separate legal entity. If you make a valid KVKK or GDPR request, we share the official identity details by email.</p><dl class="facts"><dt>App</dt><dd>VERIQ (com.fluidgalaxy.codeflow)</dd><dt>Developer</dt><dd>Fluid Galaxy Labs (individual developer), Türkiye</dd><dt>Email</dt><dd><a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></dd><dt>Effective</dt><dd>30 December 2026</dd></dl></section></article><article class="pane" id="en-kvkk" lang="en" data-lang="en"><header><h1 tabindex="-1">KVKK notice</h1><p class="sub">Information under Article 10 of Turkish Law No. 6698 about personal data that reaches us.</p></header><section class="card"><div class="cardhead"><h2>At a glance</h2><span class="chip">KVKK</span></div><ul class="status"><li><span class="dot g"></span><span class="k">Codes and messages</span><span class="v g">Never reach us</span></li><li><span class="dot g"></span><span class="k">App settings and history</span><span class="v g">Never reach us</span></li><li><span class="dot y"></span><span class="k">Emails you send us</span><span class="v y">Processed</span></li><li><span class="dot y"></span><span class="k">Your Google Play review</span><span class="v y">Processed</span></li></ul></section><section class="card"><h2>Data controller</h2><p>VERIQ is made and published by an individual developer using the name Fluid Galaxy Labs. The name does not refer to a company or separate legal entity. If you make a valid KVKK or GDPR request, we share the official identity details by email.</p><dl class="facts"><dt>Developer</dt><dd>Fluid Galaxy Labs (individual developer), Türkiye</dd><dt>Email</dt><dd><a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></dd></dl></section><p class="label">Data we process</p><section class="card"><h2>If you email us</h2><dl class="facts"><dt>Data</dt><dd>Your email address, display name, message and attachments</dd><dt>Purpose</dt><dd>Answering you and fixing the problem you report</dd><dt>Legal basis</dt><dd>Legitimate interest (KVKK Art. 5/2-f)</dd><dt>Period</dt><dd>Until your request is resolved. It is then deleted unless the law requires us to keep it; you can also ask for earlier deletion.</dd></dl><p>Please do not email sensitive information such as verification codes, passwords or health information.</p></section><section class="card"><h2>If you write a Google Play review</h2><dl class="facts"><dt>Data</dt><dd>The name, rating, review, and device and version details that Google Play shows us</dd><dt>Purpose</dt><dd>Replying to the review and fixing the app</dd><dt>Legal basis</dt><dd>Legitimate interest (KVKK Art. 5/2-f)</dd><dt>Period</dt><dd>As long as the review stays on Google Play. You can delete it there.</dd></dl></section><section class="card"><h2>If you make a KVKK request</h2><dl class="facts"><dt>Data</dt><dd>The identity and contact details in your request, and the request itself</dd><dt>Purpose</dt><dd>Reviewing and answering the request</dd><dt>Legal basis</dt><dd>Legal obligation (KVKK Art. 5/2-ç) and protection of a right (Art. 5/2-e)</dd><dt>Period</dt><dd>Until the request is resolved and the legal period for a possible dispute ends</dd></dl></section><p class="label">Collection and transfer</p><section class="card"><h2>How data is collected and transferred</h2><p>We receive this data directly from you, electronically, by email and through Google Play, by fully or partly automated means.</p><p>Emails are held in Google’s Gmail service and reviews on Google Play. Google’s servers may be outside Türkiye, so when you write to us your data may be transferred abroad in order to provide the email service. Otherwise we share data only with authorities when the law requires it.</p></section><section class="card"><h2>Data that stays on your phone</h2><p>Notification content, codes, history and settings are processed on your phone and do not reach us. We therefore cannot see them, send them to you or delete them for you. The <a href="#en-deletion">Deletion</a> tab explains how to delete them.</p><p>The technical details GitHub can see during the version check are described in the <a href="#en-privacy">Privacy</a> tab; they do not reach us.</p></section><p class="label">Your rights</p><section class="card"><h2>KVKK Article 11</h2><ul><li>Learn whether your personal data is processed and ask for information</li><li>Learn the purpose and whether the data is used accordingly</li><li>Know who receives the data in Türkiye or abroad</li><li>Ask for incomplete or incorrect data to be corrected</li><li>Ask for deletion or destruction where the conditions are met</li><li>Ask for recipients to be told about corrections and deletions</li><li>Object to a result against you that comes only from automated analysis</li><li>Claim compensation for damage caused by unlawful processing</li></ul></section><section class="card"><h2>How to apply</h2><p>Write to <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a>. We answer within 30 days at the latest, free of charge; if the work involves a separate cost, the Board’s tariff may apply. We may ask for more information to confirm that the data is yours.</p><p>If you find the answer insufficient or do not get one in time, you can complain to the Turkish Personal Data Protection Board.</p><dl class="facts"><dt>Effective</dt><dd>30 December 2026</dd></dl></section></article><article class="pane" id="en-permissions" lang="en" data-lang="en"><header><h1 tabindex="-1">Permissions</h1><p class="sub">Every permission VERIQ uses, why, and how to turn it off.</p></header><p class="label">Asked of you</p><section class="card"><h2>Permissions you approve</h2><div class="rows"><div class="row"><div class="rowhead"><h3>Notification access</h3><span class="tag">Needed for code detection</span></div><p>Finds the verification code in SMS, WhatsApp and email notifications. The app explains this separately before you grant it.</p></div><div class="row"><div class="rowhead"><h3>Show notifications</h3><span class="tag">Optional</span></div><p>On Android 13 and later, shows the detected code as a notification.</p></div><div class="row"><div class="rowhead"><h3>Battery optimization exemption</h3><span class="tag">Optional</span></div><p>Keeps Android from stopping VERIQ in the background and delaying codes. It gives no access to data.</p></div></div></section><p class="label">Granted at install</p><section class="card"><h2>Other permissions</h2><div class="rows"><div class="row"><div class="rowhead"><h3>Internet</h3><span class="tag">Version check</span></div><p>Only to read the version file on GitHub.</p></div><div class="row"><div class="rowhead"><h3>Network state</h3><span class="tag">Version check</span></div><p>To avoid sending the request when there is no connection.</p></div><div class="row"><div class="rowhead"><h3>Vibration</h3><span class="tag">Off by default</span></div><p>To vibrate when a code arrives; you turn it on in Settings.</p></div></div></section><section class="card"><h2>What VERIQ does not ask for</h2><p>It does not ask to read SMS or to access contacts, location, camera, microphone, photos, files or accounts.</p></section><section class="card"><h2>Withdrawing a permission</h2><p>Open the <strong>Permissions</strong> tab in VERIQ or <strong>Settings &gt; Apps &gt; VERIQ</strong> on your phone. Once notification access is off, VERIQ cannot read new notifications.</p></section></article><article class="pane" id="en-deletion" lang="en" data-lang="en"><header><h1 tabindex="-1">Data deletion</h1><p class="sub">Your data is on your phone, so deleting it is in your hands.</p></header><p class="label">Data on your phone</p><section class="card"><h2>Inside the app</h2><div class="rows"><div class="row"><div class="rowhead"><h3>Last code</h3><span class="tag">Home</span></div><p>Tap <strong>Clear</strong> on the “Last Detected OTP” card. The code, its source and time are deleted.</p></div><div class="row"><div class="rowhead"><h3>History</h3><span class="tag">History</span></div><p>Tap <strong>Clear History</strong> or choose a shorter automatic clearing period.</p></div></div></section><section class="card"><h2>Deleting everything</h2><p>On your phone, go to <strong>Settings &gt; Apps &gt; VERIQ &gt; Storage &gt; Clear data</strong>, or uninstall VERIQ. All records and settings are deleted and cannot be recovered. Menu names vary by phone brand.</p><p>VERIQ has no accounts, so there is no account or server record to delete.</p></section><p class="label">What you sent us</p><section class="card"><h2>Emails and reviews</h2><p>To have your email deleted, write to <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a> from the same address with the subject “data deletion”. We answer within 30 days at the latest. If the law requires us to keep something, we will tell you.</p><p>You can delete your Google Play review yourself on Google Play.</p></section></article></main>
+<footer data-lang="tr" lang="tr">Son güncelleme: 30 Aralık 2026 · © 2026 Fluid Galaxy Labs</footer>
+<footer data-lang="en" lang="en">Last updated: 30 December 2026 · © 2026 Fluid Galaxy Labs</footer>
+</div>
+<script>
+(function(){
+var d=document,r=d.documentElement,names={tr:'gizlilik',en:'privacy'},pair={gizlilik:'privacy',kvkk:'kvkk',izinler:'permissions',silme:'deletion'},back={};
+Object.keys(pair).forEach(function(k){back[pair[k]]=k});
+r.classList.add('js');
+var panes={};d.querySelectorAll('.pane').forEach(function(x){panes[x.id]=x;x.removeAttribute('id')});
+function show(user){
+ var id=location.hash.slice(1),el=panes[id];
+ if(!el){var l0=/^tr/i.test(navigator.language||'tr')?'tr':'en';id=l0+'-'+names[l0];el=panes[id]}
+ var l=id.slice(0,2),k=id.slice(3);
+ r.lang=l;
+ d.querySelectorAll('.pane').forEach(function(x){x.classList.toggle('on',x===el)});
+ d.querySelectorAll('.tabs,footer').forEach(function(x){x.classList.toggle('on',x.dataset.lang===l)});
+ d.querySelectorAll('.tabs a').forEach(function(a){if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ d.querySelectorAll('.lang a').forEach(function(a){var t=a.dataset.to;a.hash=t===l?id:t+'-'+(t==='en'?pair[k]:back[k]);if(t===l)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+ d.title='VERIQ · '+el.querySelector('h1').textContent;
+ if(user){window.scrollTo(0,0);el.querySelector('h1').focus({preventScroll:true})}
+}
+window.addEventListener('hashchange',function(){show(true)});show(false);
+})();
+</script>
 </body>
 </html>
